@@ -28,11 +28,10 @@ window.onload = async () => {
   d3.csv('/cars.csv', (d) => data.push(d)).then((result) => {
     console.log(data);
     draw_scatterplot_v5(data);
+    // draw_scatterplot_v7(data);
     draw_legend(data);
   });
   
-  // const data = await d3.csv(link);
-  // draw_scatter_plot_v7(data);
 };
 
 // adapted from https://d3-graph-gallery.com/graph/interactivity_zoom.html
@@ -209,7 +208,7 @@ function draw_legend(data) {
 }
 
 // https://observablehq.com/@d3/brushable-scatterplot
-function draw_scatter_plot_v7(data) {
+function draw_scatterplot_v7(data) {
   // Specify the chart’s dimensions.
   const width = 928;
   const height = 600;
