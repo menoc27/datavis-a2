@@ -25,7 +25,7 @@ const features = [
 window.onload = async () => {
   const data = [];
 
-  d3.csv('/cars.csv', (d) => data.push(d)).then((result) => {
+  d3.csv('./cars.csv', (d) => data.push(d)).then((result) => {
     console.log(data);
     draw_scatterplot_v5(data);
     // draw_scatterplot_v7(data);
